@@ -1,0 +1,44 @@
+/* ==========================================================================
+   Estilos solo de esta landing (Licitaciones).
+   Usan únicamente tokens del UI Kit; no forman parte del kit.
+   ========================================================================== */
+
+/* BLOQUE (solo esta página): hero oscuro — variante de hero-form en azul marino, sin foto */
+.p-hero-dark {
+  position: relative; isolation: isolate; color: #fff;
+  background: url("../assets/bg-particles.svg") right top no-repeat, linear-gradient(160deg, var(--x-navy-900) 0%, var(--x-navy) 100%);
+}
+.p-hero-dark .x-display strong { color: var(--x-blue-200); }
+.p-hero-dark .b-hero__desc { margin-bottom: 24px; }
+.p-hero-dark .b-demo { box-shadow: 0 30px 60px -20px rgba(0, 0, 0, .5); }
+.p-form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+
+/* Pasos con etiqueta de beneficio */
+.p-steps .b-step small { margin-top: 2px; }
+.p-steps .b-step .x-badge { margin-top: 18px; }
+
+/* BLOQUE (solo esta página): ai — visión de producto prevista (no es funcionalidad activa) */
+.p-ai {
+  padding: 48px; border-radius: var(--x-r-lg);
+  background: linear-gradient(127deg, var(--x-bg-soft) 0%, var(--x-bg-ice) 100%);
+  border: 1px dashed rgba(95, 120, 252, .5);
+}
+.p-ai__head { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 16px; margin-bottom: 20px; }
+.p-ai__head .x-icon { width: 44px; height: 44px; margin: 0; border-radius: 12px; background: #fff; }
+.p-ai__head .x-icon svg { width: 22px; height: 22px; }
+.p-ai__head .x-eyebrow { margin: 0; }
+.p-ai__intro { display: grid; grid-template-columns: 1.1fr 1fr; gap: 16px 64px; align-items: end; margin-bottom: 32px; }
+.p-ai__intro p { margin: 0; font-size: 17px; }
+.p-ai__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.p-ai__grid .x-card { box-shadow: none; }
+.p-ai__grid .b-step__num { display: block; margin-bottom: 14px; }
+.p-ai__note { margin: 24px 0 0; font-size: 13px; color: var(--x-muted); }
+
+@media (max-width: 980px) {
+  .p-ai__intro { grid-template-columns: 1fr; }
+}
+@media (max-width: 767px) {
+  .p-form-row { grid-template-columns: 1fr; }
+  .p-ai { padding: 28px 22px; }
+  .p-ai__grid { grid-template-columns: 1fr; }
+}
